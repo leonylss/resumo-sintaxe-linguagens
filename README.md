@@ -1,0 +1,1 @@
+Este repositório contém meus estudos e anotações sobre a sintaxe básica das linguagens de programação: C, C++, C# e java. O objetivo é servir como uma consulta rápida para os comandos fundamentais de entrada, saída e processamento.
